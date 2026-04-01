@@ -1,6 +1,6 @@
 package hospital.management.system;
 
-import com.mysql.cj.protocol.Resultset;
+
 import net.proteanit.sql.DbUtils;
 
 import javax.swing.*;
@@ -36,32 +36,32 @@ public class Employee_info extends JFrame {
             e.printStackTrace();
         }
 
-        JLabel label1 = new JLabel("Name");
+        JLabel label1 = new JLabel("Doc_ID");
         label1.setBounds(41,9,70,20);
         label1.setFont(new Font("Tahoma", Font.BOLD, 14));
         panel.add(label1);
 
-        JLabel label2 = new JLabel("Age");
+        JLabel label2 = new JLabel("Name");
         label2.setBounds(230,9,70,20);
         label2.setFont(new Font("Tahoma", Font.BOLD, 14));
         panel.add(label2);
 
-        JLabel label3 = new JLabel("Phone Number");
+        JLabel label3 = new JLabel("Age");
         label3.setBounds(350,9,150,20);
         label3.setFont(new Font("Tahoma", Font.BOLD, 14));
         panel.add(label3);
 
-        JLabel label4 = new JLabel("Salary");
+        JLabel label4 = new JLabel("Phone_No");
         label4.setBounds(550,9,70,20);
         label4.setFont(new Font("Tahoma", Font.BOLD, 14));
         panel.add(label4);
 
-        JLabel label5 = new JLabel("Gmail");
+        JLabel label5 = new JLabel("Salary");
         label5.setBounds(720,9,70,20);
         label5.setFont(new Font("Tahoma", Font.BOLD, 14));
         panel.add(label5);
 
-        JLabel label6 = new JLabel("ID Number");
+        JLabel label6 = new JLabel("Gmail");
         label6.setBounds(850,9,150,20);
         label6.setFont(new Font("Tahoma", Font.BOLD, 14));
         panel.add(label6);
